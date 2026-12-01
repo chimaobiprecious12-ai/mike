@@ -1,1 +1,11 @@
 @import "tailwindcss";
+@keyframes hero-slide {
+  0%   { transform: translateX(100vw);  opacity: 0; }  /* starts off-screen on the right */
+  25%  { transform: translateX(0);      opacity: 1; }  /* slides into its normal place */
+  75%  { transform: translateX(0);      opacity: 1; }  /* stays visible for a while */
+  100% { transform: translateX(-100vw); opacity: 0; }  /* leaves off-screen on the left */
+}
+
+.animate-hero {
+  animation: hero-slide 10s ease-in-out infinite;
+}
