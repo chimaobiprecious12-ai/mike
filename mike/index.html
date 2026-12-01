@@ -1,0 +1,282 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Feane</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@500;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  </head>
+
+  <body class="overflow-x-hidden">
+
+    <div id="app" class="min-h-screen bg-cover bg-center bg-[url('/src/assets/burger.jpg')]">
+
+      <!-- NAVBAR -->
+      <nav class="flex flex-col items-center justify-between gap-5 px-5 py-6 md:flex-row md:gap-6 md:px-10">
+
+        <a href="/" class="text-2xl font-bold text-white lg:ml-20">Feane</a>
+
+        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white md:gap-6 lg:gap-8">
+          <li><a href="#app">HOME</a></li>
+          <li><a href="#menu">MENU</a></li>
+          <li><a href="#about">ABOUT</a></li>
+          <li><a href="#book">BOOK TABLE</a></li>
+        </ul>
+
+        <div class="flex flex-wrap items-center justify-center gap-4 text-white">
+          <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+          <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+          <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+
+          <a href="#" class="rounded-full bg-amber-400 px-5 py-2 text-center text-lg text-white hover:bg-amber-500 lg:px-6 lg:text-xl">
+            Order online
+          </a>
+        </div>
+      </nav>
+
+      <!-- HERO SECTION -->
+      <section class="animate-hero mx-auto mt-10 max-w-2xl px-5 text-center text-white md:mx-0 md:ml-10 md:px-0 md:text-left lg:ml-[140px]">
+
+        <h1 class="font-script text-3xl text-white">Fast Food Restaurant</h1>
+
+        <p class="mx-auto mt-3 max-w-md break-words md:mx-0">
+          Doloremque, itaque aperiam facilis rerum, commodi, temporibus sapiente ad mollitia laborum quam quisquam esse error unde. Tempora ex doloremque, labore, sunt repellat dolore, iste magni quos nihil ducimus libero ipsam.
+        </p>
+
+        <a href="#" class="mt-4 inline-block rounded-full bg-amber-400 px-6 py-2 text-xl text-white hover:bg-amber-500">
+          Order now
+        </a>
+
+        <div class="mt-5 flex w-full justify-center gap-3 md:justify-start">
+          <img src="./src/assets/f8.png" alt="" class="h-16 w-16 object-contain sm:h-20 sm:w-20">
+          <img src="./src/assets/f9.png" alt="" class="h-16 w-16 object-contain sm:h-20 sm:w-20">
+        </div>
+
+      </section>
+
+      <!-- DOTS -->
+      <div id="dots" class="mt-10 flex items-center justify-center gap-3 pb-8 md:ml-10 md:justify-start lg:ml-[140px]">
+        <button aria-label="Slide 1" class="dot h-5 w-5 rounded-full bg-amber-400 transition-all"></button>
+        <button aria-label="Slide 2" class="dot h-3 w-3 rounded-full bg-white transition-all"></button>
+        <button aria-label="Slide 3" class="dot h-3 w-3 rounded-full bg-white transition-all"></button>
+      </div>
+
+    </div>
+
+    <!-- PROMOTIONAL CARDS -->
+    <section class="mt-10 grid grid-cols-1 gap-5 px-4 py-8 md:grid-cols-2 md:px-10 lg:px-[140px]">
+
+      <div class="flex min-h-[217px] w-full items-center rounded bg-[#222831] p-4">
+        <img class="h-24 w-24 shrink-0 rounded-full border-4 border-[#ffbe33] object-cover sm:h-32 sm:w-32 lg:h-40 lg:w-40" src="./src/assets/burger 1.jpg" alt="Tasty Thursdays burger">
+        <div class="ml-4 min-w-0 text-white lg:ml-8">
+          <h3 class="text-lg sm:text-xl lg:text-2xl">Tasty Thursdays</h3>
+          <p class="text-3xl lg:text-4xl">20% off</p>
+          <a href="#" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+        </div>
+      </div>
+
+      <div class="flex min-h-[217px] w-full items-center rounded bg-[#222831] p-4">
+        <img class="h-24 w-24 shrink-0 rounded-full border-4 border-[#ffbe33] object-cover sm:h-32 sm:w-32 lg:h-40 lg:w-40" src="./src/assets/pizza.jpg" alt="Pizza Days pizza">
+        <div class="ml-4 min-w-0 text-white lg:ml-8">
+          <h3 class="text-lg sm:text-xl lg:text-2xl">Pizza Days</h3>
+          <p class="text-3xl lg:text-4xl">15% off</p>
+          <a href="#" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- MENU FILTER -->
+    <section id="menu" class="mx-auto max-w-[1250px] px-4 pt-10 pb-6 sm:py-16 sm:pb-8">
+      <h2 class="mb-6 text-center text-2xl font-semibold sm:text-3xl">Our Menu</h2>
+
+      <div id="filters" class="flex flex-wrap justify-center gap-2 sm:gap-4">
+        <button data-filter="all" class="filter-btn rounded-full bg-[#222831] px-5 py-2 text-white transition sm:px-6">All</button>
+        <button data-filter="burger" class="filter-btn rounded-full px-5 py-2 font-medium transition sm:px-6">Burger</button>
+        <button data-filter="pizza" class="filter-btn rounded-full px-5 py-2 font-medium transition sm:px-6">Pizza</button>
+        <button data-filter="pasta" class="filter-btn rounded-full px-5 py-2 font-medium transition sm:px-6">Pasta</button>
+        <button data-filter="fries" class="filter-btn rounded-full px-5 py-2 font-medium transition sm:px-6">Fries</button>
+      </div>
+    </section>
+
+    <!-- MENU CARDS -->
+    <div id="menu-grid" class="mx-auto mb-10 grid max-w-[1250px] grid-cols-1 gap-8 px-4 sm:grid-cols-2 lg:grid-cols-3">
+
+      <div data-category="pizza" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/pizza 2.png" alt="Delicious Pizza" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Pizza</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$20</span>
+            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="burger" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/f2.png" alt="Delicious Burger" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Burger</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$15</span>
+            <a href="#" aria-label="Add Delicious Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="pizza" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/delicious pizza.png" alt="Delicious Pizza" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Pizza</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$17</span>
+            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="pasta" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/pasta.png" alt="Delicious Pasta" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Pasta</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$18</span>
+            <a href="#" aria-label="Add Delicious Pasta to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="fries" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/fries.png" alt="Delicious Fries" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Fries</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$10</span>
+            <a href="#" aria-label="Add Delicious Fries to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="pizza" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/pizza 2.png" alt="Delicious Pizza" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Pizza</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$15</span>
+            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="burger" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/burger.png" alt="Tasty Burger" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Tasty Burger</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$12</span>
+            <a href="#" aria-label="Add Tasty Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="burger" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/f8.png" alt="Tasty Burger" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Tasty Burger</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$14</span>
+            <a href="#" aria-label="Add Tasty Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+      <div data-category="pasta" class="menu-card flex w-full flex-col rounded-bl-4xl bg-[#f1f2f3]">
+        <img class="mx-auto block h-40 w-40 object-contain p-4 sm:h-50 sm:w-50" src="./src/assets/f9.png" alt="Delicious Pasta" loading="lazy">
+        <div class="flex flex-1 flex-col rounded-bl-sm rounded-br-4xl bg-[#222831] px-5 pb-6 pt-5 text-white sm:px-6">
+          <h3 class="text-xl font-medium leading-relaxed">Delicious Pasta</h3>
+          <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
+          <div class="mt-auto flex items-center justify-between pt-3">
+            <span>$10</span>
+            <a href="#" aria-label="Add Delicious Pasta to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <div class="mb-8 mt-8 text-center">
+      <a href="#" class="inline-block rounded-full bg-[#ffbe33] px-12 py-2 text-xl text-white hover:bg-amber-400">View More</a>
+    </div>
+
+    <!-- ABOUT -->
+    <section id="about" class="mb-15 flex flex-col items-center gap-8 bg-[#222831] px-5 py-10 text-white lg:flex-row lg:gap-12 lg:px-[140px]">
+      <img class="h-auto w-full max-w-md lg:max-w-xl" src="./src/assets/about-img.png" alt="About Feane" loading="lazy">
+
+      <div class="text-center lg:text-left">
+        <h2 class="mb-3 text-3xl font-bold">We Are Feane</h2>
+        <p class="mx-auto max-w-md lg:mx-0">There are many variations of passages of Lorem Ipsum available, but the majority have suffered alteration in some form, by injected humour, or randomised words which don't look even slightly believable. If you are going to use a passage of Lorem Ipsum, you need to be sure there isn't anything embarrassing hidden in the middle of text. All</p>
+      </div>
+    </section>
+
+    <!-- BOOK A TABLE + MAP -->
+    <section id="book" class="mx-auto mb-16 max-w-[1250px] px-5">
+
+      <h2 class="mb-8 font-script text-4xl font-medium leading-tight sm:text-[42px]">Book A Table</h2>
+
+      <div class="grid grid-cols-1 items-center gap-10 lg:grid-cols-2">
+
+        <form action="#" method="post" class="w-full max-w-[555px]">
+
+          <div class="mb-5"><input type="text" name="name" placeholder="Your Name" aria-label="Your name" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+          <div class="mb-5"><input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone number" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+          <div class="mb-5"><input type="email" name="email" placeholder="Your Email" aria-label="Your email" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+
+          <div class="relative mb-5">
+            <select name="persons" aria-label="Number of persons" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25 cursor-pointer appearance-none pr-12">
+              <option value="" selected disabled hidden>How many persons?</option>
+              <option>1 person</option>
+              <option>2 persons</option>
+              <option>3 persons</option>
+              <option>4 persons</option>
+              <option>5 persons</option>
+              <option>6 persons</option>
+              <option>7 or more</option>
+            </select>
+            <svg class="pointer-events-none absolute right-[18px] top-1/2 h-2 w-3 -translate-y-1/2 text-amber-400" viewBox="0 0 12 8" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M1 1l5 5 5-5" /></svg>
+          </div>
+
+          <div class="mb-5"><input type="date" name="date" aria-label="Booking date" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+
+          <button type="submit" class="h-[50px] w-50 rounded-full bg-amber-400 text-base font-semibold text-black transition hover:bg-amber-500">Book now</button>
+        </form>
+
+        <div class="h-80 w-full overflow-hidden rounded-3xl sm:h-96 lg:h-[520px]">
+          <iframe title="Map of our location in Aba, Abia" class="h-full w-full" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d127165.43316645047!2d7.366946!3d5.116629!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x104299308f30fbf3%3A0x98345ebf0c8cbca1!2sAba%2C%20Abia!5e0!3m2!1sen!2sng!4v1795875274393!5m2!1sen!2sng" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+        </div>
+
+      </div>
+    </section>
+    
+    <div>
+      <h1 class="text-center justify-center items-center text-black italic">What Says Our Customers
+    </h1>
+    <img src="./src/assets/burger 1.jpg" alt="">
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+    <script src="https://kit.fontawesome.com/85c548b9f6.js" crossorigin="anonymous"></script>
+
+  </body>
+</html>
