@@ -16,28 +16,38 @@
     <div id="app" class="min-h-screen bg-cover bg-center bg-[url('/src/assets/burger.jpg')]">
 
       <!-- NAVBAR -->
-      <nav class="flex flex-col items-center justify-between gap-5 px-5 py-6 md:flex-row md:gap-6 md:px-10">
+<nav class="flex flex-wrap items-center justify-between gap-5 px-5 py-6 md:flex-nowrap md:gap-6 md:px-10">
 
-        <a href="/" class="text-2xl font-bold text-white lg:ml-20">chigozirim</a>
+  <a href="/" class="text-2xl font-bold text-white lg:ml-20">chigozirim</a>
 
-        <ul class="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm text-white md:gap-6 lg:gap-8">
-          <li><a href="#app">HOME</a></li>
-          <li><a href="#menu">MENU</a></li>
-          <li><a href="#about">ABOUT</a></li>
-          <li><a href="#book">BOOK TABLE</a></li>
-        </ul>
+  <!-- Hamburger button (phones only) -->
+  <button id="menu-toggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu"
+          class="text-2xl text-white md:hidden">
+    <i id="menu-icon" class="fa-solid fa-bars"></i>
+  </button>
 
-        <div class="flex flex-wrap items-center justify-center gap-4 text-white">
-          <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
-          <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
-          <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+  <!-- Menu: hidden on phones until the button is tapped, always visible from md up -->
+  <div id="mobile-menu"
+       class="hidden w-full flex-col items-center gap-5 rounded-xl bg-[#222831]/95 py-5 md:flex md:w-auto md:flex-1 md:flex-row md:justify-between md:gap-6 md:bg-transparent md:py-0">
 
-          <a href="#" class="rounded-full bg-amber-400 px-5 py-2 text-center text-lg text-white hover:bg-amber-500 lg:px-6 lg:text-xl">
-            Order online
-          </a>
-        </div>
-      </nav>
+    <ul class="flex flex-col items-center gap-3 text-sm text-white md:flex-row md:gap-6 lg:gap-8 ml-50">
+      <li><a href="#app">HOME</a></li>
+      <li><a href="#menu">MENU</a></li>
+      <li><a href="#about">ABOUT</a></li>
+      <li><a href="#book">BOOK TABLE</a></li>
+    </ul>
 
+    <div class="flex flex-wrap items-center justify-center gap-4 text-white">
+      <a href="#" aria-label="Account"><i class="fa-solid fa-user"></i></a>
+      <a href="#" aria-label="Cart"><i class="fa-solid fa-cart-shopping"></i></a>
+      <a href="#" aria-label="Search"><i class="fa-solid fa-magnifying-glass"></i></a>
+
+      <a href="#" class="rounded-full bg-amber-400 px-5 py-2 text-center text-lg text-white hover:bg-amber-500 lg:px-6 lg:text-xl">
+        Order online
+      </a>
+    </div>
+  </div>
+</nav>
       <!-- HERO SECTION -->
       <section class="animate-hero mx-auto mt-10 max-w-2xl px-5 text-center text-white md:mx-0 md:ml-10 md:px-0 md:text-left lg:ml-[140px]">
 
@@ -240,7 +250,9 @@
         <form action="#" method="post" class="w-full max-w-[555px]">
 
           <div class="mb-5"><input type="text" name="name" placeholder="Your Name" aria-label="Your name" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+
           <div class="mb-5"><input type="tel" name="phone" placeholder="Phone Number" aria-label="Phone number" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
+
           <div class="mb-5"><input type="email" name="email" placeholder="Your Email" aria-label="Your email" required class="h-[50px] w-full rounded-md border border-neutral-400 bg-white px-5 text-base text-black placeholder-black outline-none transition focus:border-amber-400 focus:ring-4 focus:ring-amber-400/25"></div>
 
           <div class="relative mb-5">
