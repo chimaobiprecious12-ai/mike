@@ -13,6 +13,13 @@
 
   <body class="w-full overflow-x-hidden">
 
+    <!-- CART ICON (defined once, reused with <use href="#i-cart">) -->
+    <svg xmlns="http://www.w3.org/2000/svg" class="hidden" aria-hidden="true">
+      <symbol id="i-cart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+        <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" />
+      </symbol>
+    </svg>
+
     <!-- overflow-hidden here clips the hero animation so it can never widen the page -->
     <div id="app" class="min-h-screen overflow-hidden bg-cover bg-center bg-[url('/src/assets/burger.jpg')]">
 
@@ -27,17 +34,32 @@
             <a href="#menu" class="py-3 hover:text-amber-400">MENU</a>
             <a href="#about" class="py-3 hover:text-amber-400">ABOUT</a>
             <a href="#book" class="py-3 hover:text-amber-400">BOOK TABLE</a>
-            <a href="#" class="rounded-full bg-amber-400 px-5 py-2 text-center font-semibold text-black hover:bg-amber-500">Order online</a>
+
+            <!-- CART BUTTON (desktop) -->
+            <button type="button" class="cart-btn relative p-1 hover:text-amber-400" aria-label="Open cart">
+              <svg class="size-7"><use href="#i-cart" /></svg>
+              <span class="cart-count absolute -right-2 -top-1 rounded-full bg-amber-400 px-1.5 text-xs font-bold text-black">0</span>
+            </button>
+
+            <a href="#menu" class="rounded-full bg-amber-400 px-5 py-2 text-center font-semibold text-black hover:bg-amber-500">Order online</a>
           </div>
 
-          <button id="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false" class="lg:hidden">
-            <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
-            </svg>
-            <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden size-7">
-              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
-            </svg>
-          </button>
+          <!-- CART BUTTON (mobile) + HAMBURGER -->
+          <div class="flex items-center gap-4 lg:hidden">
+            <button type="button" class="cart-btn relative p-1" aria-label="Open cart">
+              <svg class="size-7"><use href="#i-cart" /></svg>
+              <span class="cart-count absolute -right-2 -top-1 rounded-full bg-amber-400 px-1.5 text-xs font-bold text-black">0</span>
+            </button>
+
+            <button id="menu-btn" type="button" aria-label="Toggle menu" aria-expanded="false">
+              <svg id="icon-open" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 6.75h16.5M3.75 12h16.5M3.75 17.25h16.5" />
+              </svg>
+              <svg id="icon-close" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="hidden size-7">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M6 18 18 6M6 6l12 12" />
+              </svg>
+            </button>
+          </div>
         </div>
 
         <div id="mobile-menu" class="hidden flex-col border-t border-white/10 bg-black/60 px-5 pb-5 md:px-10 lg:hidden">
@@ -45,7 +67,7 @@
           <a href="#menu" class="py-3 hover:text-amber-400">MENU</a>
           <a href="#about" class="py-3 hover:text-amber-400">ABOUT</a>
           <a href="#book" class="py-3 hover:text-amber-400">BOOK TABLE</a>
-          <a href="#" class="mt-2 rounded-full bg-amber-400 px-5 py-2 text-center font-semibold text-black hover:bg-amber-500">Order online</a>
+          <a href="#menu" class="mt-2 rounded-full bg-amber-400 px-5 py-2 text-center font-semibold text-black hover:bg-amber-500">Order online</a>
         </div>
       </nav>
 
@@ -59,7 +81,7 @@
             Craving something delicious? Sink your teeth into our flame-grilled burgers, piled high with melted cheese and fresh toppings. Dig into hot, crispy pizzas with a golden crust and bubbling, stretchy cheese. Every bite is bold, juicy, and made fresh just for you. One taste and you'll be back for more!
           </p>
 
-          <a href="#" class="mt-4 inline-block rounded-full bg-amber-400 px-6 py-2 text-lg text-white hover:bg-amber-500 sm:text-xl">
+          <a href="#menu" class="mt-4 inline-block rounded-full bg-amber-400 px-6 py-2 text-lg text-white hover:bg-amber-500 sm:text-xl">
             Order now
           </a>
 
@@ -88,7 +110,7 @@
         <div class="ml-4 min-w-0 text-white lg:ml-8">
           <h3 class="text-lg sm:text-xl lg:text-2xl">Tasty Thursdays</h3>
           <p class="text-3xl lg:text-4xl">20% off</p>
-          <a href="#" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          <a href="#menu" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></a>
         </div>
       </div>
 
@@ -97,7 +119,7 @@
         <div class="ml-4 min-w-0 text-white lg:ml-8">
           <h3 class="text-lg sm:text-xl lg:text-2xl">Pizza Days</h3>
           <p class="text-3xl lg:text-4xl">15% off</p>
-          <a href="#" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+          <a href="#menu" class="mt-3 inline-flex items-center gap-2 rounded-2xl bg-amber-300 px-3 py-2 text-sm sm:text-base">Order Now <svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></a>
         </div>
       </div>
 
@@ -116,7 +138,8 @@
       </div>
     </section>
 
-    <!-- MENU CARDS: 1 column phone, 2 tablet, 3 desktop -->
+    <!-- MENU CARDS: 1 column phone, 2 tablet, 3 desktop.
+         Each cart button has data-name, data-price (in $) and data-img -->
     <div id="menu-grid" class="mx-auto mb-10 grid max-w-[1250px] grid-cols-1 gap-8 px-4 sm:grid-cols-2 sm:px-6 lg:grid-cols-3">
 
       <div data-category="pizza" class="menu-card flex w-full min-w-0 flex-col rounded-bl-4xl bg-[#f1f2f3]">
@@ -126,7 +149,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$20</span>
-            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="pizza-1" data-name="Delicious Pizza" data-price="20" data-img="./src/assets/pizza 2.png" aria-label="Add Delicious Pizza to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -138,7 +161,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$15</span>
-            <a href="#" aria-label="Add Delicious Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="burger-1" data-name="Delicious Burger" data-price="15" data-img="./src/assets/f2.png" aria-label="Add Delicious Burger to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -150,7 +173,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$17</span>
-            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="pizza-2" data-name="Delicious Pizza" data-price="17" data-img="./src/assets/delicious pizza.png" aria-label="Add Delicious Pizza to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -162,7 +185,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$18</span>
-            <a href="#" aria-label="Add Delicious Pasta to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="pasta-1" data-name="Delicious Pasta" data-price="18" data-img="./src/assets/pasta.png" aria-label="Add Delicious Pasta to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -174,7 +197,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$10</span>
-            <a href="#" aria-label="Add Delicious Fries to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="fries-1" data-name="Delicious Fries" data-price="10" data-img="./src/assets/fries.png" aria-label="Add Delicious Fries to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -186,7 +209,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$15</span>
-            <a href="#" aria-label="Add Delicious Pizza to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="pizza-3" data-name="Delicious Pizza (Small)" data-price="15" data-img="./src/assets/pizza 2.png" aria-label="Add Delicious Pizza to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -198,7 +221,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$12</span>
-            <a href="#" aria-label="Add Tasty Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="burger-2" data-name="Tasty Burger" data-price="12" data-img="./src/assets/burger.png" aria-label="Add Tasty Burger to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -210,7 +233,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$14</span>
-            <a href="#" aria-label="Add Tasty Burger to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="burger-3" data-name="Tasty Burger Deluxe" data-price="14" data-img="./src/assets/f8.png" aria-label="Add Tasty Burger to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -222,7 +245,7 @@
           <p class="mt-2 text-[15px] leading-relaxed">Veniam debitis quaerat officiis quasi cupiditate quo, quisquam velit, magnam voluptatem repellendus sed eaque</p>
           <div class="mt-auto flex items-center justify-between pt-3">
             <span>$10</span>
-            <a href="#" aria-label="Add Delicious Pasta to cart" class="rounded-full bg-amber-400 p-2"><svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" class="size-6 shrink-0" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 3h1.386c.51 0 .955.343 1.087.835l.383 1.437M7.5 14.25a3 3 0 0 0-3 3h15.75m-12.75-3h11.218c1.121-2.3 2.1-4.684 2.924-7.138a60.114 60.114 0 0 0-16.536-1.84M7.5 14.25 5.106 5.272M6 20.25a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Zm12.75 0a.75.75 0 1 1-1.5 0 .75.75 0 0 1 1.5 0Z" /></svg></a>
+            <button type="button" class="add-to-cart rounded-full bg-amber-400 p-2" data-id="pasta-2" data-name="Delicious Pasta (Mini)" data-price="10" data-img="./src/assets/f9.png" aria-label="Add Delicious Pasta to cart"><svg class="size-6 shrink-0" aria-hidden="true"><use href="#i-cart" /></svg></button>
           </div>
         </div>
       </div>
@@ -330,8 +353,37 @@
     <div class="bg-[#222831] px-4 py-4 text-center text-sm text-white">
       <h2>© 2026 All Rights Reserved By Free Html Templates</h2>
       <p class="mt-1">© Distributed By ThemeWagon</p>
-      <script type="module" src="/src/main.js"></script>
     </div>
+
+    <!-- ========== CART DRAWER ========== -->
+    <div id="cart-overlay" class="fixed inset-0 z-40 hidden bg-black/50"></div>
+
+    <aside id="cart-drawer" class="fixed right-0 top-0 z-50 flex h-full w-full max-w-sm translate-x-full flex-col bg-white text-black shadow-xl transition-transform duration-300" aria-label="Shopping cart">
+      <div class="flex items-center justify-between border-b border-neutral-200 p-4">
+        <h2 class="text-xl font-semibold">Your Cart</h2>
+        <button id="cart-close" type="button" class="text-3xl leading-none" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div id="cart-items" class="flex-1 space-y-4 overflow-y-auto p-4"></div>
+
+      <div class="space-y-3 border-t border-neutral-200 p-4">
+        <input id="cust-name" type="text" placeholder="Your name" class="h-11 w-full rounded-md border border-neutral-400 px-3 outline-none focus:border-amber-400">
+        <input id="cust-phone" type="tel" placeholder="Phone number" class="h-11 w-full rounded-md border border-neutral-400 px-3 outline-none focus:border-amber-400">
+        <input id="cust-email" type="email" placeholder="Email (for your receipt)" class="h-11 w-full rounded-md border border-neutral-400 px-3 outline-none focus:border-amber-400">
+        <textarea id="cust-address" rows="2" placeholder="Delivery address" class="w-full rounded-md border border-neutral-400 px-3 py-2 outline-none focus:border-amber-400"></textarea>
+
+        <div class="flex justify-between text-lg font-semibold">
+          <span>Total</span><span id="cart-total">₦0</span>
+        </div>
+        <button id="checkout-btn" type="button" class="h-12 w-full rounded-full bg-amber-400 font-semibold text-black hover:bg-amber-500">Pay now</button>
+      </div>
+    </aside>
+
+    <!-- Paystack popup library (must load before cart.js runs) -->
+    <script src="https://js.paystack.co/v1/inline.js"></script>
+
+    <script type="module" src="/src/main.js"></script>
+    <script type="module" src="/src/cart.js"></script>
     <script src="https://kit.fontawesome.com/85c548b9f6.js" crossorigin="anonymous"></script>
 
   </body>
